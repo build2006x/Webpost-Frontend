@@ -1,0 +1,139 @@
+
+textarea{
+    border:1px double white;
+    outline:none;
+    width:48%;
+    min-height:100px;
+    border-radius:5px;
+    background:none;
+    resize:none;
+    color:white;
+    height:50px;
+
+}
+
+/* update styling */
+
+.update_area{
+    border:1px solid white;
+    max-width:600px;
+    min-height:500px;
+    margin-left:3%;
+    padding:40px;
+    color:white;
+}
+
+
+
+.update_area h3{
+    font-family:'poppins';
+    transform:translateX(-10px);
+    text-transform:capitalize;
+}
+
+.update_area h1{
+    font-family:'poppins';
+    font-weight:300;
+    text-transform:capitalize;
+}
+
+.update_area input{
+    padding:10px;
+    background:transparent;
+    border:none;
+    width:250px;
+    border-radius:5px;
+    font-family:'poppins';
+    border:1px solid white;
+    color:white;
+}
+
+.update_button{
+text-transform:uppercase;
+border-radius:5px;    
+}
+
+/* css media queries for the update  */
+
+
+
+
+@media screen and (max-width:640px)
+{
+
+    .update_area{
+    border:1px solid white;
+    max-width:100%;
+    min-height:470px;
+    margin:0 15px;
+    padding:40px;
+    color:white;
+}
+
+
+}
+
+@media screen and (max-width:552px)
+{
+
+.update_area h3{
+    font-family:'poppins';
+    text-transform:capitalize;
+    font-size:1.1rem;
+}
+
+.update_area h1{
+    font-family:'poppins';
+    font-weight:300;
+    font-size:2rem;
+    text-transform:capitalize;
+}
+
+}
+
+@media screen and (max-width:529px)
+{
+   .update_area h3{
+        transform:translateX(0px);
+    }
+}
+
+@media screen and (max-width:523px)
+{
+    
+.update_area h1{
+    font-family:'poppins';
+    font-weight:900;
+    font-size:1.7rem;
+    text-transform:capitalize;
+}
+
+.update_area input{
+ margin-bottom:30px;
+}
+
+}
+
+@media screen and (max-width:600px)
+{
+
+.update_area .add{
+       width:250px;
+}
+}
+
+@media screen and (max-width:440px)
+{
+
+    .update_area h3{
+    margin-top:15px;
+    }
+}
+
+
+@media screen and (max-width:586px)
+{
+    .update_area{
+        margin-top:15%;
+    }
+}

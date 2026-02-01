@@ -1,0 +1,111 @@
+/* css for the app.css  */
+
+/* Import Poppins with thin to bold weights */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
+
+/* Import Cinzel (regular + bold) */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
+
+/* app nav bar */
+
+.nav_bar{
+    display:flex;
+    gap:2.5rem;
+    padding:2% 2%;
+    margin-bottom:2%;
+}
+
+.nav_bar p{
+    font-family:'poppins';
+    font-weight:500;
+    font-size:0.8rem;
+    cursor:pointer;
+    color:white;
+    transition:0.3s ease;
+    letter-spacing:0.4px;
+}
+.nav_bar .menubar{
+    width:50px;
+    transform:translateY(-10px);
+}
+
+.nav_bar p:hover{
+    color:rgba(128, 128, 128, 0.26);
+}
+
+.nav_bar .menubar{
+    margin-right:auto;
+}
+
+.nav_bar .close{
+    display:none;
+    width:25px;
+    transform:translateY(2px);
+}
+
+.hamburger{
+    width:20px;
+    display:none;
+    float:right;
+    margin:29px 45px;
+}
+
+
+@media screen and (max-width:586px)
+{
+
+    nav{
+        position:fixed;
+        top:0;
+        background:rgba(255, 255, 255, 0.93);
+        right:-100%;
+        width:min(10em,100%);
+        z-index:10;
+        height:100vh;
+        border-left:30px;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+   
+    .nav_bar p{
+        color:black;
+    }
+
+    .nav_bar .close{
+        display:block;
+        margin-left:10px;
+    }
+    .nav_bar.closed{
+        right:-100%;
+    }
+
+    .hamburger{
+        margin:32px 40px;
+    }
+
+    .nav_bar.show{
+        right:0;
+    }
+
+    
+    .nav_bar{
+        display:flex;
+        gap:1rem;
+        padding:2% 2%;
+    }
+
+    nav {
+        flex-direction:column;
+    }
+
+    nav img{
+        margin-top:20px;
+    }
+
+}
+
+

@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
+
+.home_page{
+    background:transparent;
+    border:1px solid #ffffff; 
+    max-width:100%;
+    transform:translateY(-20px);
+    color:white;
+    min-height:600px;
+    font-weight:200;
+    margin:0 15px;
+    font-family:'poppins';
+    border:0.5px solid white;
+}
+
+.home_page li{
+    font-size:4rem;
+}
+
+.get_items h1,h3,p{
+    margin:10px;
+    font-weight:300;
+}
+
+.home_page .get_items p{
+        margin-bottom:25px;
+}
+
+#get_request .buttons{
+    display:flex;
+}
+
+.home_page{
+    display:grid;
+    padding:3%;
+    gap:4rem;
+    grid-template-columns:repeat(2,2fr);
+}
+
+
+#get_request{
+    background: rgba(0, 0, 0, 0.55);      /* semi-transparent black */
+    backdrop-filter: blur(6px);           /* glassy blur */
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display:flex; 
+    align-items:center;
+    padding:0 20px;
+    justify-content:space-between;
+    border-radius: 18px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.07);
+    max-width:635px;
+    height:300px;
+}
+
+.empty_post{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* this is for the buttons in the blogs post */
+
+
+button{padding: 10px 22px;
+    background: rgba(255, 255, 255, 0.15);   /* soft glass white */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+}
+
+.buttons{
+  transform:translateY(-50px);
+}
+
+/* Delete button (red tint) */
+
+.delete {
+    background:red;
+    margin-left:15px;
+    border: 1px solid rgba(255, 0, 0, 0.35);
+}
+
+.delete:hover {
+    background: rgba(255, 0, 0, 0.35);
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.25);
+}
+
+/* Update button (blue tint) */
+.update {
+    background: rgb(45, 148, 157);
+    border: 1px solid rgba(0, 128, 255, 0.35);
+}
+
+.update:hover {
+    background: rgba(0, 128, 255, 0.35);
+    box-shadow: 0 0 12px rgba(0, 128, 255, 0.25);
+}
+
+
+/* media queries  */
+
+@media screen and (max-width:1142px){
+    .home_page{
+    padding:5px;
+    display:flex;
+    gap:1rem;
+    flex-direction:column;
+    align-items:center;
+}
+
+
+#get_request .buttons{
+    display:flex;
+}
+
+#get_request{
+padding:70px;
+gap:5rem;
+}
+
+
+}
+
+@media screen and (max-width:745px){
+    .home_page li{
+    font-size:2rem;
+}
+
+}
+
+
+@media screen and (max-width:397px){
+   .home_page li{
+    font-size:1.4rem;
+   }
+}
+
+
+/* writing media quries for the div in mobile size  */
+
+
+@media screen and (max-width:615px)
+{
+
+    #get_request{
+    background: rgba(0, 0, 0, 0.55);      /* semi-transparent black */
+    backdrop-filter: blur(6px);           /* glassy blur */
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display:flex; 
+    margin-top:10px;
+    align-items:center;
+    padding:10px 20px;
+    justify-content:space-between;
+    border-radius: 18px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.07);
+    max-width:565px;
+    height:200px;
+}
+}
+
+
+@media screen and (max-width:530px)
+{
+    .get_items h1,h3,p{
+    margin:10px;
+    font-weight:300;
+    font-size:1rem;
+}
+
+   #get_request{
+    background: rgba(0, 0, 0, 0.55);      /* semi-transparent black */
+    backdrop-filter: blur(6px);           /* glassy blur */
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display:flex; 
+    align-items:center;
+    padding:10px 20px;
+    justify-content:space-between;
+    border-radius: 18px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.07);
+       max-width:100%;
+    height:200px;
+}
+
+
+button{padding:10px 17px;
+    background: rgba(255, 255, 255, 0.15);   /* soft glass white */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+}
+
+}
+
+@media screen and (max-width:480px)
+{
+     #get_request{
+    background: rgba(0, 0, 0, 0.55);      /* semi-transparent black */
+    backdrop-filter: blur(6px);           /* glassy blur */
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display:flex; 
+    align-items:center;
+    padding:10px 20px;
+    justify-content:space-between;
+    border-radius: 18px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.07);
+    max-width:100%;
+    height:200px;
+}
+}
+
+@media screen and (max-width:482px)
+{
+
+       #get_request{
+    background: rgba(0, 0, 0, 0.55);      /* semi-transparent black */
+    backdrop-filter: blur(6px);           /* glassy blur */
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display:flex; 
+    align-items:center;
+    padding:10px 20px;
+    justify-content:space-around;
+    border-radius: 18px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.07);
+    max-width:100%;
+    height:150px;
+}
+
+ .get_items h1,h3,p{
+    margin:10px;
+    font-weight:300;
+    font-size:0.9rem;
+}
+
+button{padding:8px 12px;
+    background: rgba(255, 255, 255, 0.15);   /* soft glass white */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius:5px;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size:10px;
+    font-weight: 500;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+}
+
+}
+
+@media  screen and (max-width:514px){
+    
+.get_items h1,h3,p{
+    margin:4px;
+    font-weight:300;
+}
+}
+
+@media screen and (max-width:456px)
+{
+    
+       #get_request{
+    background: rgba(0, 0, 0, 0.55);      /* semi-transparent black */
+    backdrop-filter: blur(6px);           /* glassy blur */
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display:flex; 
+    align-items:center;
+    margin:10px 30px;
+    padding:15px 20px;
+    justify-content:space-around;
+    border-radius: 18px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.07);
+    max-width:100%;
+    height:150px;
+}
+.get_items h1,h3,p{
+    margin:3px;
+    font-weight:300;
+    font-size:0.7rem;
+}
+
+}
+
+@media screen and (max-width:586px)
+{
+
+    .home_page{
+        margin-top:10%;
+    }
+
+    #get_request{
+           max-width:100%;
+    }
+    
+}
